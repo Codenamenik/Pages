@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://cybercubed.dk/</loc></url>
-  <url><loc>https://cybercubed.dk/coding</loc></url>
-  <url><loc>https://cybercubed.dk/coding/projects</loc></url>
-  <url><loc>https://cybercubed.dk/blender</loc></url>
-  <url><loc>https://cybercubed.dk/blender/gallery</loc></url>
-  <url><loc>https://cybercubed.dk/dnd</loc></url>
-  <url><loc>https://cybercubed.dk/dnd/campaigns</loc></url>
-  <url><loc>https://cybercubed.dk/about</loc></url>
+  <url><loc>https://cybercubed.dk/coding/</loc></url>
+  <url><loc>https://cybercubed.dk/coding/projects/</loc></url>
+  <url><loc>https://cybercubed.dk/blender/</loc></url>
+  <url><loc>https://cybercubed.dk/blender/gallery/</loc></url>
+  <url><loc>https://cybercubed.dk/dnd/</loc></url>
+  <url><loc>https://cybercubed.dk/dnd/campaigns/</loc></url>
+  <url><loc>https://cybercubed.dk/about/</loc></url>
 </urlset>

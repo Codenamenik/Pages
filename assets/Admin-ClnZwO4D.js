@@ -1,0 +1,1 @@
+import{_ as e,c as t,V as s,o as c}from"./index-JNm7CTGo.js";const n={__name:"Admin",setup(r){const a=`${s}/admin/`;return(_,m)=>(c(),t("iframe",{src:a,class:"admin-iframe",title:"Site admin"}))}},i=e(n,[["__scopeId","data-v-e98a5eb2"]]);export{i as default};

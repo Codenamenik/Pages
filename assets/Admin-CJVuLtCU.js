@@ -1,1 +1,0 @@
-import{_ as e,c as t,X as s,o as c}from"./index-C1Pa9C-6.js";const n={__name:"Admin",setup(r){const a=`${s}/admin/`;return(_,m)=>(c(),t("iframe",{src:a,class:"admin-iframe",title:"Site admin"}))}},i=e(n,[["__scopeId","data-v-e98a5eb2"]]);export{i as default};

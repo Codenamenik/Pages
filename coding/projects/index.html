@@ -23,6 +23,33 @@
   <meta property="og:image:height" content="512">
   <meta property="og:image:alt" content="CyberCubed profile picture">
   <meta name="twitter:card" content="summary">
+  <!-- Structured data (schema.org). Static on purpose: prerender-routes.mjs copies
+       this block unchanged into every per-route page; the entities are site-wide. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://cybercubed.dk/#website",
+        "url": "https://cybercubed.dk/",
+        "name": "CyberCubed",
+        "description": "CyberCubed — Personal website for coding, Blender 3D art, and D&D campaigns",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://cybercubed.dk/#person" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://cybercubed.dk/#person",
+        "name": "Niklas J. Haunstrup",
+        "alternateName": "Cyber³",
+        "url": "https://cybercubed.dk/",
+        "image": "https://cybercubed.dk/Profile_Picture_CyberCubed.jpg",
+        "mainEntityOfPage": "https://cybercubed.dk/about/"
+      }
+    ]
+  }
+  </script>
   <!-- FOUC guard: paint the page black, margin-free, before styles.css loads -->
   <style>
     body {

@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /admin-view
 
 Sitemap: https://cybercubed.dk/sitemap.xml
